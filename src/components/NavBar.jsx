@@ -1,5 +1,5 @@
 function Navbar() {
-    return(
+    return (
         <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
             <div className="container">
                 <a className="navbar-brand fw-bold" href="#inicio">Mi Portfolio</a>
@@ -17,7 +17,7 @@ function Navbar() {
                 </div>
             </div>
         </nav>
-    )
+    );
 }
 
 export default Navbar;
