@@ -3,8 +3,7 @@ import Hero from './components/Hero';
 import About from './components/About.jsx';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
-// import ProjectCard from './components/ProjectCard.jsx';
-// import Footer from './components/Footer';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -14,6 +13,7 @@ function App() {
       <About />
       <Skills />
       <Projects/>
+      <Footer />
     </>
   )
 }
