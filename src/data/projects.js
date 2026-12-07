@@ -1,4 +1,4 @@
-const projects = [
+const proyectos = [
     {
         nombre: "AutoNova",
         descripcion: "Proyecto Intermodular AutoNova 1º Evaluación",
@@ -19,4 +19,4 @@ const projects = [
     }
 ];
 
-export default projects;
+export default proyectos;
