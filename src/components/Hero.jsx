@@ -4,7 +4,7 @@ function Hero() {
             <div className="container">
                 <div className="row align-items-center">
                     <div className="col-12 col-md text-center">
-                        <img src="../../public/images/profile.webp" alt="Foto de perfil" className="img-fluid rounded-circle" width={200}></img>
+                        <img src="../assets/images/profile.webp" alt="Foto de perfil" className="img-fluid rounded-circle" width={200}></img>
                     </div>
                     <div className="col-12 col-md-6 text-center text-md-start">
                         <h1>Hola, soy Axel</h1>
