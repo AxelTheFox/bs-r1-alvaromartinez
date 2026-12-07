@@ -1,16 +1,38 @@
-# React + Vite
+# Mi Portfolio Personal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
+He realizado este portfolio personal usando React, Vite y Bootstrap para mostrar mi presentación, habilidades y proyectos.
 
-Currently, two official plugins are available:
+## Tecnologías
+- React
+- Vite
+- JavaScript
+- Bootstrap
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Componentes
+El proyecto está estructurado en varios componentes:
+- Navbar
+- Hero
+- About
+- Skills
+- Projects
+- ProjectCard
+- Footer
 
-## React Compiler
+Las habilidades y los proyectos se muestran haciendo uso de arrays y el método `.map()`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Diseño responsive
+La web se adapta a móviles, tablets y ordenadores mediante el sistema de rejilla de Bootstrap.
 
-## Expanding the ESLint configuration
+## Instalación
+Antes de clonar y ejecutar el proyecto es muy importante **tener Git y Node instalados en el equipo**. Una vez instalados,
+para ejecutar el proyecto hay que realizar estos pasos en una terminal:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/AxelTheFox/bs-r1-alvaromartinez
+npm install
+npm run dev
+```
+
+## Autor
+GitHub: [AxelTheFox](https://github.com/AxelTheFox)
